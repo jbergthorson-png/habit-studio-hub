@@ -5,7 +5,7 @@ host = ".".join(["bergthor2", "gumroad", "com"])
 errors = []
 
 # 1. Check required sections exist
-for sec in ["Complete Local Contractor 3-Kit Bundle", "TheHabitStudioShop", "Essential Field Tech & Diagnostic Gear", "StockPulse Auto-Reorder"]:
+for sec in ["Complete Local Contractor 3-Kit Bundle", "TheHabitStudioShop", "Essential Field Tech &amp; Diagnostic Gear", "StockPulse Auto-Reorder"]:
     if sec not in html:
         errors.append(f"MISSING SECTION: {sec}")
 
